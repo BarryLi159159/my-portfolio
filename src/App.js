@@ -10,8 +10,8 @@ function Profile() {
   return <header id="home">
     <div>
       <h1>Chenhao Li</h1>
-      <p>I am a research intern at the <a href="https://svl.stanford.edu/">Stanford Vision and Learning Lab</a> in Jiajun Wu’s group.<br/>I work on whole-body manipulation. I study how robots can learn coordinated movements from human demonstrations.</p>
-      <p>I earned my M.S. from <a href="https://www.cmu.edu/">Carnegie Mellon University</a> and my B.S. from <a href="https://www.wpi.edu/">Worcester Polytechnic Institute</a>, both in mechanical engineering. Previously, I worked on humanoid locomotion at <a href="https://www.unitree.com/">Unitree Robotics</a> and robot safety evaluation at SafeWorld Robotics.</p>
+      <p>I am a research intern at the <a href="https://svl.stanford.edu/">Stanford Vision and Learning Lab</a> in Jiajun Wu’s group.<br/>I work on loco-manipulation. I study how robots can learn coordinated movements from human demonstrations.</p>
+      <p>I earned my M.S. from <a href="https://www.cmu.edu/">Carnegie Mellon University</a> and my B.S. from <a href="https://www.wpi.edu/">Worcester Polytechnic Institute</a>, both in mechanical engineering. Previously, I worked on humanoid whole-body control at <a href="https://www.unitree.com/">Unitree Robotics</a> and robot safety evaluation at SafeWorld Robotics.</p>
       <nav aria-label="Contact and CV">
         <a href="mailto:BarryLi159@outlook.com">Email</a>
         <a download="Chenhao-Li-CV.pdf" href={process.env.PUBLIC_URL+"/Chenhao-Li-CV.pdf"}>CV</a>

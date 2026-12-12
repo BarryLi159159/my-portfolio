@@ -22,7 +22,7 @@ test("portfolio links, research entries and project disclosures", () => {
     }
     const swing = container.querySelector('a[aria-label="DeformX project website"] video');
     expect(swing.autoplay && swing.muted && swing.loop && swing.playsInline).toBe(true);
-    expect(container.querySelector("header").textContent).toContain("I work on whole-body manipulation.");
+    expect(container.querySelector("header").textContent).toContain("I work on loco-manipulation.");
     const ditto = container.querySelector('a[href="https://arxiv.org/abs/2610.00781"]').closest("article");
     expect(ditto.querySelector(".venue").textContent).toBe("Under Review at ICRA 2027");
     expect(ditto.querySelector(".venue + .workshops em").textContent).toBe(
